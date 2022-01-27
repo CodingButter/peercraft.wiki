@@ -10,13 +10,13 @@ If no name is provided peercraft will initialize with the label of your computer
 ```lua
 local p2p = PeerCraft:new()
 ```
-## Initialize with Custom Name
+### Initialize with Custom Name
 If you'd like to set the name that you'll be using to connect to a room with that can be done like so
 ```lua
 local p2p = PeerCraft:new("Evil CodingButter")
 ```
 
-## Returns 
+### Returns 
 PeerCraft:new() returns a table with some handy methods and attributes
 
 - on
