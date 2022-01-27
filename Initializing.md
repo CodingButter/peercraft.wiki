@@ -19,9 +19,10 @@ local p2p = PeerCraft:new("Evil CodingButter")
 ### Returns 
 PeerCraft:new() returns a table with some handy methods and attributes
 
-- [on](!https://github.com/CodingButter/peercraft/wiki/Methods#on)
-- send
-- connect
-- attachEventLoop
-- getRooms
-- joinRoom
+- [on](https://github.com/CodingButter/peercraft/wiki/Methods#on)
+- [send](https://github.com/CodingButter/peercraft/wiki/Methods#send)
+- [connect](https://github.com/CodingButter/peercraft/wiki/Methods#connect)
+- [attachEventLoop](https://github.com/CodingButter/peercraft/wiki/Methods#attachEventLoop)
+- [getRooms](https://github.com/CodingButter/peercraft/wiki/Methods#getRooms)
+- [id](https://github.com/CodingButter/peercraft/wiki/Attributes#id)
+- [peers](https://github.com/CodingButter/peercraft/wiki/Attributes#peers)
