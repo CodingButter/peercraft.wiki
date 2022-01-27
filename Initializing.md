@@ -19,7 +19,7 @@ local p2p = PeerCraft:new("Evil CodingButter")
 ### Returns 
 PeerCraft:new() returns a table with some handy methods and attributes
 
-- on
+- [on](!https://github.com/CodingButter/peercraft/wiki/Methods#on)
 - send
 - connect
 - attachEventLoop
