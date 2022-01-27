@@ -1,9 +1,8 @@
 # PeerCraft
-### Extend Your Reach
-
+## Extend Your Reach
 PeerCraft allows you to connect to CC computers on any server anywhere
 
-## Eample
+### Eample
 
 ```lua 
 local PeerCraft = require "peercraft"
