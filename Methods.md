@@ -14,8 +14,15 @@ The peer is a table containing the peer information of the peer that send the ev
 p2p:send(event:String,payload:Any):Void
 Sends an event with a payload as the second parameter
 
+# getRooms
+p2p.getRooms(lobby:String):Table<{room:String,users:Int,public:Boolean}>
+Accepts a lobby name and returns an array of Rooms 
+- room is the String name of the room
+- users is the Integer of users in the room
+- public is a Boolean describing whether it requires a password
+
 # connect
-p2p:connect(lobby:String,room:String,password:String<optional>):Void
+p2p:connect(lobby:String, room:String, password:String<optional>):Void
 Connect will add you to the current room But does not initiate any functionality you must finally attach your event loop
 
 # attachEventLoop
