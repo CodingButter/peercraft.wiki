@@ -25,4 +25,5 @@ PeerCraft:new() returns a table with some handy methods and attributes
 - [attachEventLoop](https://github.com/CodingButter/peercraft/wiki/Methods#attachEventLoop)
 - [getRooms](https://github.com/CodingButter/peercraft/wiki/Methods#getRooms)
 - [id](https://github.com/CodingButter/peercraft/wiki/Properties#id)
+- [username](https://github.com/CodingButter/peercraft/wiki/Properties#username)
 - [peers](https://github.com/CodingButter/peercraft/wiki/Properties#peers)
